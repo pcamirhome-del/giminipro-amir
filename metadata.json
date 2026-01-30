@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Gemini Amir pro",
+  "description": "A comprehensive AI suite featuring NotebookLM-style podcast generation, real-time voice chat, video creation with Veo, and multimodal grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
